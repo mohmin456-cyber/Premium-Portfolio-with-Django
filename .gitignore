@@ -1,0 +1,12 @@
+# Database
+*.sqlite3
+db.sqlite3
+
+# Environments / Secrets
+.env
+env/
+venv/
+
+# Python cache
+__pycache__/
+*.pyc
